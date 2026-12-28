@@ -18,7 +18,7 @@ The ZIP includes both slot widths, STEP files, geometry-only 3MF files, the fit 
 
 I built this duct to run four passive CMP 170HX cards in a tower case. Two 80 × 80 × 38 mm fans push air through one printed chamber into all four heatsinks. The fans slide in from the side, so I can mount the empty duct first and still reach the four power plugs.
 
-The photos show my working build with a HUANANZHI H12D-8D in a Fractal Design Define XL R2 with both HDD cages removed. I printed the part in PETG on a Creality Ender-3 V3 SE. I have no temperature or noise measurements to share yet.
+The photos show my working build with a HUANANZHI H12D-8D in a Fractal Design Define XL R2 with both HDD cages removed. I printed the part in PETG on a Creality Ender-3 V3 SE. [Operating telemetry recorded on 28 December 2026](THERMAL_2026-12-28.md) shows sampled peaks of 58 °C GPU core and 71 °C HBM during ordinary inference, with a combined sampled GPU power peak of 805 W. This is not a steady-state stress test; individual fan RPM, ambient temperature and noise have not been verified.
 
 ## Will it fit?
 

@@ -2,6 +2,8 @@
 
 **[Download R14 · ZIP](https://github.com/dimasalmin/cmp170hx-r14/raw/refs/heads/main/CMP170HX_R14_Community.zip)** · [A4 fit guide · PDF](CMP170HX_R14_Fit_Guide.pdf) · [Инструкция на русском](README_RU.md) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
+[Fit calculator · RU / EN](https://dimasalmin.github.io/cmp170hx-r14/) · [CMP Wiki](https://cmp.wiki/wiki/Printable_shrouds_and_ducts#R14_fit_and_installation) · [Printables](https://www.printables.com/model/1983751-r14-air-duct-for-4x-nvidia-cmp-170hx-and-2x-arctic) · [Thingiverse](https://www.thingiverse.com/thing:7461398) · [Cults3D](https://cults3d.com/ru/3d-model/gadzhet/r14-vozduhovod-dlya-4-nvidia-cmp-170hx-pod-dva-arctic-s8038-10k) · [GitHub · R14](https://github.com/dimasalmin/cmp170hx-r14/releases/tag/R14)
+
 ![Installed R14 duct with four CMP 170HX cards and two ARCTIC fans](01_Installed.jpg)
 
 | Part | Use |
